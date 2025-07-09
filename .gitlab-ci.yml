@@ -1,0 +1,13 @@
+stages:          
+  - deploy
+
+deploy-staging:
+  stage: deploy
+  tags:
+    - onesight-staging
+
+  script:
+    - /usr/bin/sudo /usr/bin/systemctl restart pull-backend.service
+  
+  after_script:
+    - /usr/bin/journalctl -u pull-backend.service --since "20 min ago"

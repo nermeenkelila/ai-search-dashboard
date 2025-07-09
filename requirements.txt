@@ -1,0 +1,11 @@
+Django
+djangorestframework
+django-environ
+mysqlclient
+djangorestframework-simplejwt
+django-injector
+drf-spectacular
+django-extensions
+django-cors-headers
+requests
+django-crontab

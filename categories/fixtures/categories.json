@@ -1,0 +1,5042 @@
+[
+{
+  "model": "categories.category",
+  "pk": 1,
+  "fields": {
+    "name": "منتجات الأطفال",
+    "language": "ar",
+    "integration_id": 124
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 2,
+  "fields": {
+    "name": "عروض المنتجات الطازجة",
+    "language": "ar",
+    "integration_id": 366
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 3,
+  "fields": {
+    "name": "حفاضات الأطفال",
+    "language": "ar",
+    "integration_id": 125
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 4,
+  "fields": {
+    "name": "الدجاج",
+    "language": "ar",
+    "integration_id": 65
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 5,
+  "fields": {
+    "name": "منتجات العناية بالأطفال",
+    "language": "ar",
+    "integration_id": 128
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 6,
+  "fields": {
+    "name": "لحوم ودواجن",
+    "language": "ar",
+    "integration_id": 714
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 7,
+  "fields": {
+    "name": " الجمال والعناية الشخصية",
+    "language": "ar",
+    "integration_id": 95
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 8,
+  "fields": {
+    "name": "المنتجات الأكثر مبيعاً",
+    "language": "ar",
+    "integration_id": 429
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 9,
+  "fields": {
+    "name": "فراخ مبردة",
+    "language": "ar",
+    "integration_id": 415
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 10,
+  "fields": {
+    "name": "Test1 ",
+    "language": "ar",
+    "integration_id": 739
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 11,
+  "fields": {
+    "name": "وجبات فريش جاهزة",
+    "language": "ar",
+    "integration_id": 529
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 12,
+  "fields": {
+    "name": "الشوكولاتة",
+    "language": "ar",
+    "integration_id": 81
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 13,
+  "fields": {
+    "name": "سناكس وحلويات",
+    "language": "ar",
+    "integration_id": 80
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 14,
+  "fields": {
+    "name": "الفواكه",
+    "language": "ar",
+    "integration_id": 63
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 15,
+  "fields": {
+    "name": "Rayeb Milk",
+    "language": "en",
+    "integration_id": 586
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 16,
+  "fields": {
+    "name": "الخضروات و الفاكهة",
+    "language": "ar",
+    "integration_id": 295
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 17,
+  "fields": {
+    "name": "خضراوات",
+    "language": "ar",
+    "integration_id": 62
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 18,
+  "fields": {
+    "name": "مهرجان المانجا",
+    "language": "ar",
+    "integration_id": 722
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 19,
+  "fields": {
+    "name": "رول المطبخ",
+    "language": "ar",
+    "integration_id": 119
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 20,
+  "fields": {
+    "name": "تمر",
+    "language": "ar",
+    "integration_id": 292
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 21,
+  "fields": {
+    "name": "عروض عامة",
+    "language": "ar",
+    "integration_id": 702
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 22,
+  "fields": {
+    "name": "بلح",
+    "language": "ar",
+    "integration_id": 574
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 23,
+  "fields": {
+    "name": "أطباق جاهزة",
+    "language": "ar",
+    "integration_id": 71
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 24,
+  "fields": {
+    "name": "منتجات العناية بالوجه والجسم والبشرة",
+    "language": "ar",
+    "integration_id": 96
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 25,
+  "fields": {
+    "name": "منتجات التنظيف",
+    "language": "ar",
+    "integration_id": 6
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 26,
+  "fields": {
+    "name": "منتجات سبينيس",
+    "language": "ar",
+    "integration_id": 3
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 27,
+  "fields": {
+    "name": "منعم الأقمشة",
+    "language": "ar",
+    "integration_id": 114
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 28,
+  "fields": {
+    "name": "Half Cream Milk",
+    "language": "en",
+    "integration_id": 271
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 29,
+  "fields": {
+    "name": "Flavored Milk ",
+    "language": "en",
+    "integration_id": 313
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 30,
+  "fields": {
+    "name": "منتجات العناية بالأنسجة",
+    "language": "ar",
+    "integration_id": 115
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 31,
+  "fields": {
+    "name": "منظفات متعددة الأغراض",
+    "language": "ar",
+    "integration_id": 109
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 32,
+  "fields": {
+    "name": "لبن منزوع الدسم",
+    "language": "ar",
+    "integration_id": 46
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 33,
+  "fields": {
+    "name": "Speciality Milk",
+    "language": "en",
+    "integration_id": 47
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 34,
+  "fields": {
+    "name": "رايب",
+    "language": "ar",
+    "integration_id": 268
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 35,
+  "fields": {
+    "name": "Vegan Milk",
+    "language": "en",
+    "integration_id": 342
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 36,
+  "fields": {
+    "name": "Rayeb Milk",
+    "language": "ar",
+    "integration_id": 586
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 37,
+  "fields": {
+    "name": "Plain Yogurt",
+    "language": "en",
+    "integration_id": 49
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 38,
+  "fields": {
+    "name": "لبن نصف دسم",
+    "language": "ar",
+    "integration_id": 271
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 39,
+  "fields": {
+    "name": "لبن بنكهات",
+    "language": "ar",
+    "integration_id": 313
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 40,
+  "fields": {
+    "name": "Greek Yogurt",
+    "language": "en",
+    "integration_id": 50
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 41,
+  "fields": {
+    "name": "البان خاصة",
+    "language": "ar",
+    "integration_id": 47
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 42,
+  "fields": {
+    "name": "Eggs",
+    "language": "en",
+    "integration_id": 54
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 43,
+  "fields": {
+    "name": "لبن نباتي",
+    "language": "ar",
+    "integration_id": 342
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 44,
+  "fields": {
+    "name": "Eggs",
+    "language": "en",
+    "integration_id": 571
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 45,
+  "fields": {
+    "name": "زبادي سادة",
+    "language": "ar",
+    "integration_id": 49
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 46,
+  "fields": {
+    "name": "Cream & Spread Cheese",
+    "language": "en",
+    "integration_id": 43
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 47,
+  "fields": {
+    "name": "زبادي بالنكهات",
+    "language": "ar",
+    "integration_id": 51
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 48,
+  "fields": {
+    "name": "Fresh spices",
+    "language": "en",
+    "integration_id": 495
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 49,
+  "fields": {
+    "name": "زبادي يوناني",
+    "language": "ar",
+    "integration_id": 50
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 50,
+  "fields": {
+    "name": "Butter",
+    "language": "en",
+    "integration_id": 52
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 51,
+  "fields": {
+    "name": "بيض",
+    "language": "ar",
+    "integration_id": 571
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 52,
+  "fields": {
+    "name": "Small Home Electronics",
+    "language": "en",
+    "integration_id": 139
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 53,
+  "fields": {
+    "name": "شرائح الجبن",
+    "language": "ar",
+    "integration_id": 41
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 54,
+  "fields": {
+    "name": "Kettles & Coffee Makers",
+    "language": "en",
+    "integration_id": 149
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 55,
+  "fields": {
+    "name": "العيش",
+    "language": "ar",
+    "integration_id": 57
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 56,
+  "fields": {
+    "name": "Electronics",
+    "language": "en",
+    "integration_id": 138
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 57,
+  "fields": {
+    "name": "الملابس والمفروشات",
+    "language": "ar",
+    "integration_id": 177
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 58,
+  "fields": {
+    "name": "Shavers",
+    "language": "en",
+    "integration_id": 162
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 59,
+  "fields": {
+    "name": "الأرز",
+    "language": "ar",
+    "integration_id": 11
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 60,
+  "fields": {
+    "name": "Personal Care",
+    "language": "en",
+    "integration_id": 160
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 61,
+  "fields": {
+    "name": "أرز",
+    "language": "ar",
+    "integration_id": 640
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 62,
+  "fields": {
+    "name": "التونة",
+    "language": "ar",
+    "integration_id": 18
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 63,
+  "fields": {
+    "name": "Vacuum Cleaners",
+    "language": "en",
+    "integration_id": 147
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 64,
+  "fields": {
+    "name": "اكسسوارات المنزل",
+    "language": "ar",
+    "integration_id": 130
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 65,
+  "fields": {
+    "name": "Blenders & Food Preparation",
+    "language": "en",
+    "integration_id": 169
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 66,
+  "fields": {
+    "name": "المنزل والحديقة",
+    "language": "ar",
+    "integration_id": 129
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 67,
+  "fields": {
+    "name": "أعشاب وتوابل",
+    "language": "ar",
+    "integration_id": 28
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 68,
+  "fields": {
+    "name": "شيبس و كراكرز و فشار",
+    "language": "ar",
+    "integration_id": 85
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 69,
+  "fields": {
+    "name": "سبريد",
+    "language": "ar",
+    "integration_id": 23
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 70,
+  "fields": {
+    "name": "المشروبات الغازية",
+    "language": "ar",
+    "integration_id": 76
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 71,
+  "fields": {
+    "name": "المربى والعسل والأطعمة القابلة للدهن",
+    "language": "ar",
+    "integration_id": 20
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 72,
+  "fields": {
+    "name": "المشروبات",
+    "language": "ar",
+    "integration_id": 72
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 73,
+  "fields": {
+    "name": "عسل",
+    "language": "ar",
+    "integration_id": 22
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 74,
+  "fields": {
+    "name": "صلصة وصوصات",
+    "language": "ar",
+    "integration_id": 34
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 75,
+  "fields": {
+    "name": "المكرونة",
+    "language": "ar",
+    "integration_id": 12
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 76,
+  "fields": {
+    "name": "Irons",
+    "language": "en",
+    "integration_id": 148
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 77,
+  "fields": {
+    "name": "الحبوب",
+    "language": "ar",
+    "integration_id": 30
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 78,
+  "fields": {
+    "name": "مربي",
+    "language": "ar",
+    "integration_id": 21
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 79,
+  "fields": {
+    "name": "Ventilating Fans",
+    "language": "en",
+    "integration_id": 322
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 80,
+  "fields": {
+    "name": "القهوة",
+    "language": "ar",
+    "integration_id": 75
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 81,
+  "fields": {
+    "name": "Fans",
+    "language": "en",
+    "integration_id": 140
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 82,
+  "fields": {
+    "name": "الخل",
+    "language": "ar",
+    "integration_id": 35
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 83,
+  "fields": {
+    "name": "Cookers & Cooker hoods",
+    "language": "en",
+    "integration_id": 154
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 84,
+  "fields": {
+    "name": "لبن بودرة",
+    "language": "ar",
+    "integration_id": 319
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 85,
+  "fields": {
+    "name": "Large Home Electronics",
+    "language": "en",
+    "integration_id": 150
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 86,
+  "fields": {
+    "name": "منتجات البقالة",
+    "language": "ar",
+    "integration_id": 7
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 87,
+  "fields": {
+    "name": "Washing Machines & Dryers",
+    "language": "en",
+    "integration_id": 156
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 88,
+  "fields": {
+    "name": "الأعشاب و المشروبات الساخنة",
+    "language": "ar",
+    "integration_id": 79
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 89,
+  "fields": {
+    "name": "TV & Receivers",
+    "language": "en",
+    "integration_id": 157
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 90,
+  "fields": {
+    "name": "شوربة",
+    "language": "ar",
+    "integration_id": 289
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 91,
+  "fields": {
+    "name": "السكر",
+    "language": "ar",
+    "integration_id": 25
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 92,
+  "fields": {
+    "name": "البقوليات",
+    "language": "ar",
+    "integration_id": 14
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 93,
+  "fields": {
+    "name": "TVs",
+    "language": "en",
+    "integration_id": 158
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 94,
+  "fields": {
+    "name": "needs categories",
+    "language": "ar",
+    "integration_id": 459
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 95,
+  "fields": {
+    "name": "الصوصات , السلطات , الأطباق الجانبية",
+    "language": "ar",
+    "integration_id": 33
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 96,
+  "fields": {
+    "name": "توابل",
+    "language": "ar",
+    "integration_id": 495
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 97,
+  "fields": {
+    "name": "منتجات البقالة",
+    "language": "ar",
+    "integration_id": 9
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 98,
+  "fields": {
+    "name": "الزبدة",
+    "language": "ar",
+    "integration_id": 52
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 99,
+  "fields": {
+    "name": "صلصة وصوصات",
+    "language": "ar",
+    "integration_id": 646
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 100,
+  "fields": {
+    "name": "أدوات المطبخ",
+    "language": "ar",
+    "integration_id": 135
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 101,
+  "fields": {
+    "name": "أجهزة منزلية صغيرة",
+    "language": "ar",
+    "integration_id": 139
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 102,
+  "fields": {
+    "name": "خضراوات مجمدة",
+    "language": "ar",
+    "integration_id": 70
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 103,
+  "fields": {
+    "name": "الأطعمة المجمدة",
+    "language": "ar",
+    "integration_id": 67
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 104,
+  "fields": {
+    "name": "غلايات المياة & ماكينات القهوة",
+    "language": "ar",
+    "integration_id": 149
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 105,
+  "fields": {
+    "name": "النودلز",
+    "language": "ar",
+    "integration_id": 13
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 106,
+  "fields": {
+    "name": "ماكينات الحلاقة",
+    "language": "ar",
+    "integration_id": 162
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 107,
+  "fields": {
+    "name": "الأرز , المكرونة و النودلز",
+    "language": "ar",
+    "integration_id": 10
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 108,
+  "fields": {
+    "name": "منتجات العناية الشخصية",
+    "language": "ar",
+    "integration_id": 160
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 109,
+  "fields": {
+    "name": "Ovens",
+    "language": "en",
+    "integration_id": 144
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 110,
+  "fields": {
+    "name": "المكانس",
+    "language": "ar",
+    "integration_id": 147
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 111,
+  "fields": {
+    "name": "Water Heaters",
+    "language": "en",
+    "integration_id": 146
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 112,
+  "fields": {
+    "name": "Hair Care",
+    "language": "en",
+    "integration_id": 161
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 113,
+  "fields": {
+    "name": "أجهزة تحضير الطعام",
+    "language": "ar",
+    "integration_id": 169
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 114,
+  "fields": {
+    "name": "Dental Care",
+    "language": "en",
+    "integration_id": 99
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 115,
+  "fields": {
+    "name": "المكواه",
+    "language": "ar",
+    "integration_id": 148
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 116,
+  "fields": {
+    "name": "Beauty",
+    "language": "en",
+    "integration_id": 4
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 117,
+  "fields": {
+    "name": "شفاطات",
+    "language": "ar",
+    "integration_id": 322
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 118,
+  "fields": {
+    "name": "Baby Products",
+    "language": "en",
+    "integration_id": 124
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 119,
+  "fields": {
+    "name": "مراوح",
+    "language": "ar",
+    "integration_id": 140
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 120,
+  "fields": {
+    "name": "Diapers",
+    "language": "en",
+    "integration_id": 125
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 121,
+  "fields": {
+    "name": "بوتجازات",
+    "language": "ar",
+    "integration_id": 154
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 122,
+  "fields": {
+    "name": "Baby Care",
+    "language": "en",
+    "integration_id": 128
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 123,
+  "fields": {
+    "name": "أجهزة منزلية كبيرة",
+    "language": "ar",
+    "integration_id": 150
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 124,
+  "fields": {
+    "name": "غسالات الملابس & مجفف",
+    "language": "ar",
+    "integration_id": 156
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 125,
+  "fields": {
+    "name": "السمن",
+    "language": "ar",
+    "integration_id": 214
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 126,
+  "fields": {
+    "name": "الزبدة , الزيت و السمن",
+    "language": "ar",
+    "integration_id": 8
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 127,
+  "fields": {
+    "name": "طعام الأطفال",
+    "language": "ar",
+    "integration_id": 126
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 128,
+  "fields": {
+    "name": "العصائر",
+    "language": "ar",
+    "integration_id": 77
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 129,
+  "fields": {
+    "name": "عصائر رمضان",
+    "language": "ar",
+    "integration_id": 559
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 130,
+  "fields": {
+    "name": "مزيل العرق",
+    "language": "ar",
+    "integration_id": 283
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 131,
+  "fields": {
+    "name": "الأجبان",
+    "language": "ar",
+    "integration_id": 39
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 132,
+  "fields": {
+    "name": "Default Category",
+    "language": "ar",
+    "integration_id": 2
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 133,
+  "fields": {
+    "name": "الأجبان المعلبة",
+    "language": "ar",
+    "integration_id": 42
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 134,
+  "fields": {
+    "name": "Cheese",
+    "language": "ar",
+    "integration_id": 583
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 135,
+  "fields": {
+    "name": "منتجات الزبادي",
+    "language": "ar",
+    "integration_id": 48
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 136,
+  "fields": {
+    "name": "سحور رمضان",
+    "language": "ar",
+    "integration_id": 330
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 137,
+  "fields": {
+    "name": "أفران",
+    "language": "ar",
+    "integration_id": 144
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 138,
+  "fields": {
+    "name": "زبادي",
+    "language": "ar",
+    "integration_id": 562
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 139,
+  "fields": {
+    "name": "سخانات مياة",
+    "language": "ar",
+    "integration_id": 146
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 140,
+  "fields": {
+    "name": "Baby Food",
+    "language": "en",
+    "integration_id": 126
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 141,
+  "fields": {
+    "name": "منتجات العناية بالشعر",
+    "language": "ar",
+    "integration_id": 161
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 142,
+  "fields": {
+    "name": " منتجات الجمال ",
+    "language": "ar",
+    "integration_id": 4
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 143,
+  "fields": {
+    "name": "Frozen Seafood",
+    "language": "en",
+    "integration_id": 301
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 144,
+  "fields": {
+    "name": " مستلزمات الشواء",
+    "language": "ar",
+    "integration_id": 134
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 145,
+  "fields": {
+    "name": "شوايات ",
+    "language": "ar",
+    "integration_id": 637
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 146,
+  "fields": {
+    "name": "الشوفان",
+    "language": "ar",
+    "integration_id": 32
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 147,
+  "fields": {
+    "name": "الكريمة",
+    "language": "ar",
+    "integration_id": 53
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 148,
+  "fields": {
+    "name": " Sham El-Nessim Celebration!",
+    "language": "ar",
+    "integration_id": 604
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 149,
+  "fields": {
+    "name": "الطحينة",
+    "language": "ar",
+    "integration_id": 36
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 150,
+  "fields": {
+    "name": "مبردات مياة",
+    "language": "ar",
+    "integration_id": 141
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 151,
+  "fields": {
+    "name": "ياميش رمضان",
+    "language": "ar",
+    "integration_id": 336
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 152,
+  "fields": {
+    "name": "الألعاب",
+    "language": "ar",
+    "integration_id": 133
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 153,
+  "fields": {
+    "name": "الجبن,منتجات الألبان والبيض",
+    "language": "ar",
+    "integration_id": 38
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 154,
+  "fields": {
+    "name": "أجهزة منزلية",
+    "language": "ar",
+    "integration_id": 696
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 155,
+  "fields": {
+    "name": "منتجات غسيل الملابس",
+    "language": "ar",
+    "integration_id": 112
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 156,
+  "fields": {
+    "name": "الزبدة",
+    "language": "ar",
+    "integration_id": 211
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 157,
+  "fields": {
+    "name": "Party",
+    "language": "en",
+    "integration_id": 137
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 158,
+  "fields": {
+    "name": "المنظفات",
+    "language": "ar",
+    "integration_id": 113
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 159,
+  "fields": {
+    "name": "Tableware",
+    "language": "en",
+    "integration_id": 136
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 160,
+  "fields": {
+    "name": "Fresh Bakeries",
+    "language": "en",
+    "integration_id": 280
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 161,
+  "fields": {
+    "name": "Sweets",
+    "language": "en",
+    "integration_id": 60
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 162,
+  "fields": {
+    "name": "Protein Bars & Granola",
+    "language": "en",
+    "integration_id": 94
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 163,
+  "fields": {
+    "name": "Nuts & Seeds",
+    "language": "en",
+    "integration_id": 31
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 164,
+  "fields": {
+    "name": "Nuts",
+    "language": "en",
+    "integration_id": 87
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 165,
+  "fields": {
+    "name": "BBQ & Grills",
+    "language": "en",
+    "integration_id": 134
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 166,
+  "fields": {
+    "name": "BBQ & Grills",
+    "language": "en",
+    "integration_id": 637
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 167,
+  "fields": {
+    "name": "Oats",
+    "language": "en",
+    "integration_id": 32
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 168,
+  "fields": {
+    "name": "Cream",
+    "language": "en",
+    "integration_id": 53
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 169,
+  "fields": {
+    "name": " Sham El-Nessim Celebration!",
+    "language": "en",
+    "integration_id": 604
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 170,
+  "fields": {
+    "name": "Tahina",
+    "language": "en",
+    "integration_id": 36
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 171,
+  "fields": {
+    "name": "طعام القطط",
+    "language": "ar",
+    "integration_id": 185
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 172,
+  "fields": {
+    "name": "Water Dispenser",
+    "language": "en",
+    "integration_id": 141
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 173,
+  "fields": {
+    "name": "منتجات الحيوانات الأليفة",
+    "language": "ar",
+    "integration_id": 183
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 174,
+  "fields": {
+    "name": "Yamish Ramdan",
+    "language": "en",
+    "integration_id": 336
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 175,
+  "fields": {
+    "name": "طعام الكلاب",
+    "language": "ar",
+    "integration_id": 184
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 176,
+  "fields": {
+    "name": "المنظفات",
+    "language": "ar",
+    "integration_id": 102
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 177,
+  "fields": {
+    "name": "Toys",
+    "language": "en",
+    "integration_id": 133
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 178,
+  "fields": {
+    "name": "ميكروويف",
+    "language": "ar",
+    "integration_id": 142
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 179,
+  "fields": {
+    "name": "المياه",
+    "language": "ar",
+    "integration_id": 73
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 180,
+  "fields": {
+    "name": "معالجة وفلاتر المياة",
+    "language": "ar",
+    "integration_id": 304
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 181,
+  "fields": {
+    "name": "Electronics Offers",
+    "language": "en",
+    "integration_id": 696
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 182,
+  "fields": {
+    "name": "رجوع المدارس",
+    "language": "ar",
+    "integration_id": 730
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 183,
+  "fields": {
+    "name": "لمة الفطار",
+    "language": "ar",
+    "integration_id": 333
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 184,
+  "fields": {
+    "name": "Butter",
+    "language": "en",
+    "integration_id": 211
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 185,
+  "fields": {
+    "name": "حلويات رمضان",
+    "language": "ar",
+    "integration_id": 345
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 186,
+  "fields": {
+    "name": "كريمة & الجبن المفرود",
+    "language": "ar",
+    "integration_id": 43
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 187,
+  "fields": {
+    "name": "Cat Food",
+    "language": "en",
+    "integration_id": 185
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 188,
+  "fields": {
+    "name": "مخبوزات طازجة",
+    "language": "ar",
+    "integration_id": 202
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 189,
+  "fields": {
+    "name": "Pets",
+    "language": "en",
+    "integration_id": 183
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 190,
+  "fields": {
+    "name": "خبز التوست",
+    "language": "ar",
+    "integration_id": 58
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 191,
+  "fields": {
+    "name": "Dog Food",
+    "language": "en",
+    "integration_id": 184
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 192,
+  "fields": {
+    "name": "العناية بالشعر",
+    "language": "ar",
+    "integration_id": 100
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 193,
+  "fields": {
+    "name": "Microwaves",
+    "language": "en",
+    "integration_id": 142
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 194,
+  "fields": {
+    "name": "مأكولات بحرية و سمك مجمد",
+    "language": "ar",
+    "integration_id": 301
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 195,
+  "fields": {
+    "name": "Fresh Bakery",
+    "language": "en",
+    "integration_id": 202
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 196,
+  "fields": {
+    "name": "أدوات الحفلات",
+    "language": "ar",
+    "integration_id": 137
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 197,
+  "fields": {
+    "name": "Toast",
+    "language": "en",
+    "integration_id": 58
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 198,
+  "fields": {
+    "name": "البسكويت",
+    "language": "ar",
+    "integration_id": 83
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 199,
+  "fields": {
+    "name": "Ramadan Dessert",
+    "language": "en",
+    "integration_id": 345
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 200,
+  "fields": {
+    "name": "الايس كريم",
+    "language": "ar",
+    "integration_id": 84
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 201,
+  "fields": {
+    "name": "Bread",
+    "language": "en",
+    "integration_id": 568
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 202,
+  "fields": {
+    "name": "أدوات المائدة",
+    "language": "ar",
+    "integration_id": 136
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 203,
+  "fields": {
+    "name": "nuts",
+    "language": "en",
+    "integration_id": 498
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 204,
+  "fields": {
+    "name": "عيش",
+    "language": "ar",
+    "integration_id": 568
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 205,
+  "fields": {
+    "name": "Water Filters & Treatment",
+    "language": "en",
+    "integration_id": 304
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 206,
+  "fields": {
+    "name": "مكسرات",
+    "language": "ar",
+    "integration_id": 498
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 207,
+  "fields": {
+    "name": "Back to School",
+    "language": "en",
+    "integration_id": 730
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 208,
+  "fields": {
+    "name": "Women",
+    "language": "ar",
+    "integration_id": 447
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 209,
+  "fields": {
+    "name": "Canned Meat",
+    "language": "en",
+    "integration_id": 16
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 210,
+  "fields": {
+    "name": "لحوم معلبة",
+    "language": "ar",
+    "integration_id": 16
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 211,
+  "fields": {
+    "name": "Kahk El Eid",
+    "language": "en",
+    "integration_id": 348
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 212,
+  "fields": {
+    "name": "Flash Sale",
+    "language": "en",
+    "integration_id": 339
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 213,
+  "fields": {
+    "name": "Lactose Free",
+    "language": "en",
+    "integration_id": 89
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 214,
+  "fields": {
+    "name": "الشاي",
+    "language": "ar",
+    "integration_id": 74
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 215,
+  "fields": {
+    "name": "Gluten Free",
+    "language": "en",
+    "integration_id": 90
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 216,
+  "fields": {
+    "name": "منتجات غسيل الأطباق",
+    "language": "ar",
+    "integration_id": 116
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 217,
+  "fields": {
+    "name": "SHOE ACCESSORIES",
+    "language": "en",
+    "integration_id": 435
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 218,
+  "fields": {
+    "name": "مستلزمات الحلويات",
+    "language": "ar",
+    "integration_id": 274
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 219,
+  "fields": {
+    "name": "Air conditioners",
+    "language": "en",
+    "integration_id": 151
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 220,
+  "fields": {
+    "name": "Refrigerators & Freezers",
+    "language": "en",
+    "integration_id": 153
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 221,
+  "fields": {
+    "name": "Sponges , Scrubbers & Gloves",
+    "language": "en",
+    "integration_id": 106
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 222,
+  "fields": {
+    "name": "سكر ومستلزمات الخبيز",
+    "language": "ar",
+    "integration_id": 24
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 223,
+  "fields": {
+    "name": "Pet Care",
+    "language": "en",
+    "integration_id": 187
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 224,
+  "fields": {
+    "name": "الصابون والاستحمام وغسيل الجسم",
+    "language": "ar",
+    "integration_id": 101
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 225,
+  "fields": {
+    "name": "Sounds ",
+    "language": "en",
+    "integration_id": 471
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 226,
+  "fields": {
+    "name": "العناية بالأسنان",
+    "language": "ar",
+    "integration_id": 99
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 227,
+  "fields": {
+    "name": "Frozen Meat",
+    "language": "en",
+    "integration_id": 450
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 228,
+  "fields": {
+    "name": "خالي من اللاكتوز",
+    "language": "ar",
+    "integration_id": 89
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 229,
+  "fields": {
+    "name": "Frozen Meats",
+    "language": "en",
+    "integration_id": 483
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 230,
+  "fields": {
+    "name": "منتجات العناية بالحيوانات الأليفة",
+    "language": "ar",
+    "integration_id": 187
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 231,
+  "fields": {
+    "name": "Women",
+    "language": "en",
+    "integration_id": 447
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 232,
+  "fields": {
+    "name": "خالي من الجلوتين",
+    "language": "ar",
+    "integration_id": 90
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 233,
+  "fields": {
+    "name": "الاسفنج , أدوات النظافة و القفازات",
+    "language": "ar",
+    "integration_id": 106
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 234,
+  "fields": {
+    "name": "كحك العيد ",
+    "language": "ar",
+    "integration_id": 348
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 235,
+  "fields": {
+    "name": "Stationary",
+    "language": "en",
+    "integration_id": 132
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 236,
+  "fields": {
+    "name": "Flash Sale",
+    "language": "ar",
+    "integration_id": 339
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 237,
+  "fields": {
+    "name": "Books",
+    "language": "en",
+    "integration_id": 389
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 238,
+  "fields": {
+    "name": "SHOE ACCESSORIES",
+    "language": "ar",
+    "integration_id": 435
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 239,
+  "fields": {
+    "name": "Dishwashers",
+    "language": "en",
+    "integration_id": 155
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 240,
+  "fields": {
+    "name": "تكييفات هواء",
+    "language": "ar",
+    "integration_id": 151
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 241,
+  "fields": {
+    "name": "Sandwiches ",
+    "language": "en",
+    "integration_id": 760
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 242,
+  "fields": {
+    "name": "الثلاجات & الفريزر",
+    "language": "ar",
+    "integration_id": 153
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 243,
+  "fields": {
+    "name": "Fan Heater ",
+    "language": "en",
+    "integration_id": 307
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 244,
+  "fields": {
+    "name": "الأدوات المكتبية",
+    "language": "ar",
+    "integration_id": 132
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 245,
+  "fields": {
+    "name": "Men",
+    "language": "en",
+    "integration_id": 444
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 246,
+  "fields": {
+    "name": "كتب",
+    "language": "ar",
+    "integration_id": 389
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 247,
+  "fields": {
+    "name": "الحلوي و العلكة",
+    "language": "ar",
+    "integration_id": 82
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 248,
+  "fields": {
+    "name": "Textiles",
+    "language": "en",
+    "integration_id": 182
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 249,
+  "fields": {
+    "name": "غسالة أطباق",
+    "language": "ar",
+    "integration_id": 155
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 250,
+  "fields": {
+    "name": "Healthy Snacks",
+    "language": "en",
+    "integration_id": 86
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 251,
+  "fields": {
+    "name": "عروض السيفود",
+    "language": "ar",
+    "integration_id": 468
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 252,
+  "fields": {
+    "name": "دفايات",
+    "language": "ar",
+    "integration_id": 307
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 253,
+  "fields": {
+    "name": "Sea Food Deals",
+    "language": "en",
+    "integration_id": 468
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 254,
+  "fields": {
+    "name": "Receivers",
+    "language": "en",
+    "integration_id": 159
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 255,
+  "fields": {
+    "name": "التلفزيونات",
+    "language": "ar",
+    "integration_id": 158
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 256,
+  "fields": {
+    "name": "Ramadan Box",
+    "language": "en",
+    "integration_id": 553
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 257,
+  "fields": {
+    "name": "طعام أورجانيك",
+    "language": "ar",
+    "integration_id": 93
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 258,
+  "fields": {
+    "name": "Organic Food",
+    "language": "en",
+    "integration_id": 93
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 259,
+  "fields": {
+    "name": "Men",
+    "language": "ar",
+    "integration_id": 444
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 260,
+  "fields": {
+    "name": "Deep Fryers",
+    "language": "en",
+    "integration_id": 145
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 261,
+  "fields": {
+    "name": "سندويشات",
+    "language": "ar",
+    "integration_id": 760
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 262,
+  "fields": {
+    "name": "Shami Cheese",
+    "language": "en",
+    "integration_id": 544
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 263,
+  "fields": {
+    "name": "المفروشات",
+    "language": "ar",
+    "integration_id": 182
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 264,
+  "fields": {
+    "name": "New Arrivals ",
+    "language": "en",
+    "integration_id": 764
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 265,
+  "fields": {
+    "name": "السناكس الصحية",
+    "language": "ar",
+    "integration_id": 86
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 266,
+  "fields": {
+    "name": "Just Fruit",
+    "language": "en",
+    "integration_id": 788
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 267,
+  "fields": {
+    "name": "Sounds ",
+    "language": "ar",
+    "integration_id": 471
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 268,
+  "fields": {
+    "name": "Electronics Deals",
+    "language": "en",
+    "integration_id": 363
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 269,
+  "fields": {
+    "name": "لحوم مجمدة",
+    "language": "ar",
+    "integration_id": 450
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 270,
+  "fields": {
+    "name": "missing images",
+    "language": "en",
+    "integration_id": 465
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 271,
+  "fields": {
+    "name": "اللحوم المجمدة",
+    "language": "ar",
+    "integration_id": 483
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 272,
+  "fields": {
+    "name": "Luggage & Accessories",
+    "language": "en",
+    "integration_id": 181
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 273,
+  "fields": {
+    "name": "تلفزيونات وريسفيرات",
+    "language": "ar",
+    "integration_id": 157
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 274,
+  "fields": {
+    "name": "Accessories ",
+    "language": "en",
+    "integration_id": 616
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 275,
+  "fields": {
+    "name": "ريسفيرات",
+    "language": "ar",
+    "integration_id": 159
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 276,
+  "fields": {
+    "name": "Mother's Day ",
+    "language": "en",
+    "integration_id": 327
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 277,
+  "fields": {
+    "name": " الأجهزة المنزلية",
+    "language": "ar",
+    "integration_id": 138
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 278,
+  "fields": {
+    "name": "Men",
+    "language": "en",
+    "integration_id": 178
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 279,
+  "fields": {
+    "name": "المأكولات البحرية و السمك",
+    "language": "ar",
+    "integration_id": 66
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 280,
+  "fields": {
+    "name": "Air Fryer",
+    "language": "en",
+    "integration_id": 610
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 281,
+  "fields": {
+    "name": "العيش والمخبوزات",
+    "language": "ar",
+    "integration_id": 56
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 282,
+  "fields": {
+    "name": "Halawet El Mouled",
+    "language": "en",
+    "integration_id": 424
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 283,
+  "fields": {
+    "name": "مخبوزات",
+    "language": "ar",
+    "integration_id": 280
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 284,
+  "fields": {
+    "name": "Nestlé Waters",
+    "language": "ar",
+    "integration_id": 763
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 285,
+  "fields": {
+    "name": "شنط & اكسسوارات",
+    "language": "ar",
+    "integration_id": 181
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 286,
+  "fields": {
+    "name": "Coca Cola Drinks",
+    "language": "ar",
+    "integration_id": 589
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 287,
+  "fields": {
+    "name": "Accessories ",
+    "language": "ar",
+    "integration_id": 616
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 288,
+  "fields": {
+    "name": "DownTown Special Offers ",
+    "language": "ar",
+    "integration_id": 592
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 289,
+  "fields": {
+    "name": "missing images",
+    "language": "ar",
+    "integration_id": 465
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 290,
+  "fields": {
+    "name": "قلايات هوائية",
+    "language": "ar",
+    "integration_id": 145
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 291,
+  "fields": {
+    "name": "جبنة شامي",
+    "language": "ar",
+    "integration_id": 544
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 292,
+  "fields": {
+    "name": "GSA Offers",
+    "language": "ar",
+    "integration_id": 670
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 293,
+  "fields": {
+    "name": "وصل حديثا",
+    "language": "ar",
+    "integration_id": 764
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 294,
+  "fields": {
+    "name": "Marina Offers ",
+    "language": "ar",
+    "integration_id": 649
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 295,
+  "fields": {
+    "name": "Just Fruit",
+    "language": "ar",
+    "integration_id": 788
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 296,
+  "fields": {
+    "name": "Deli",
+    "language": "ar",
+    "integration_id": 664
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 297,
+  "fields": {
+    "name": "عروض الأجهزة المنزلية",
+    "language": "ar",
+    "integration_id": 363
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 298,
+  "fields": {
+    "name": "Deli",
+    "language": "ar",
+    "integration_id": 676
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 299,
+  "fields": {
+    "name": "كرتونة رمضان",
+    "language": "ar",
+    "integration_id": 553
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 300,
+  "fields": {
+    "name": "عيد الأم",
+    "language": "ar",
+    "integration_id": 327
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 301,
+  "fields": {
+    "name": "Air Fryer",
+    "language": "ar",
+    "integration_id": 610
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 302,
+  "fields": {
+    "name": "حلاوة المولد",
+    "language": "ar",
+    "integration_id": 424
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 303,
+  "fields": {
+    "name": "الحلويات",
+    "language": "ar",
+    "integration_id": 60
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 304,
+  "fields": {
+    "name": "رجالي",
+    "language": "ar",
+    "integration_id": 178
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 305,
+  "fields": {
+    "name": "عروض الاجهزة المنزلية",
+    "language": "ar",
+    "integration_id": 462
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 306,
+  "fields": {
+    "name": "Snacks & Chips",
+    "language": "en",
+    "integration_id": 85
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 307,
+  "fields": {
+    "name": "عروض أونلاين",
+    "language": "ar",
+    "integration_id": 360
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 308,
+  "fields": {
+    "name": "Default Category",
+    "language": "en",
+    "integration_id": 2
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 309,
+  "fields": {
+    "name": "الفطار , المكسرات و الحبوب",
+    "language": "ar",
+    "integration_id": 29
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 310,
+  "fields": {
+    "name": "Sweets & Snacks",
+    "language": "en",
+    "integration_id": 80
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 311,
+  "fields": {
+    "name": "بروتين بار و جرانولا",
+    "language": "ar",
+    "integration_id": 94
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 312,
+  "fields": {
+    "name": "Cheese",
+    "language": "en",
+    "integration_id": 39
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 313,
+  "fields": {
+    "name": "منتجات صحية  ومتخصصة",
+    "language": "ar",
+    "integration_id": 88
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 314,
+  "fields": {
+    "name": "Suhoor Ramadan",
+    "language": "en",
+    "integration_id": 330
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 315,
+  "fields": {
+    "name": "المكسرات",
+    "language": "ar",
+    "integration_id": 31
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 316,
+  "fields": {
+    "name": "المكسرات",
+    "language": "ar",
+    "integration_id": 87
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 317,
+  "fields": {
+    "name": "Deli",
+    "language": "ar",
+    "integration_id": 655
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 318,
+  "fields": {
+    "name": "كورونا",
+    "language": "ar",
+    "integration_id": 426
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 319,
+  "fields": {
+    "name": "Cheese",
+    "language": "en",
+    "integration_id": 583
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 320,
+  "fields": {
+    "name": "Seafood",
+    "language": "ar",
+    "integration_id": 667
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 321,
+  "fields": {
+    "name": "عروض اليوم الواحد",
+    "language": "ar",
+    "integration_id": 453
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 322,
+  "fields": {
+    "name": "Cheese, Dairy & Eggs",
+    "language": "en",
+    "integration_id": 38
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 323,
+  "fields": {
+    "name": "Meat",
+    "language": "ar",
+    "integration_id": 673
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 324,
+  "fields": {
+    "name": "خالي من السكر",
+    "language": "ar",
+    "integration_id": 92
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 325,
+  "fields": {
+    "name": "Sliced Cheese",
+    "language": "en",
+    "integration_id": 41
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 326,
+  "fields": {
+    "name": "Meat",
+    "language": "ar",
+    "integration_id": 652
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 327,
+  "fields": {
+    "name": "Branded Cheese",
+    "language": "en",
+    "integration_id": 42
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 328,
+  "fields": {
+    "name": "Deli Offers ",
+    "language": "ar",
+    "integration_id": 595
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 329,
+  "fields": {
+    "name": "مستلزمات الخبيز",
+    "language": "ar",
+    "integration_id": 27
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 330,
+  "fields": {
+    "name": "Bread",
+    "language": "en",
+    "integration_id": 57
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 331,
+  "fields": {
+    "name": "Fresh Offers",
+    "language": "ar",
+    "integration_id": 598
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 332,
+  "fields": {
+    "name": "أدوات النظافة",
+    "language": "ar",
+    "integration_id": 122
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 333,
+  "fields": {
+    "name": "Bakery & Bread",
+    "language": "en",
+    "integration_id": 56
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 334,
+  "fields": {
+    "name": "Meat",
+    "language": "ar",
+    "integration_id": 661
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 335,
+  "fields": {
+    "name": "الفرش , الممسحة و الباسكت",
+    "language": "ar",
+    "integration_id": 107
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 336,
+  "fields": {
+    "name": "Yogurt",
+    "language": "en",
+    "integration_id": 48
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 337,
+  "fields": {
+    "name": "Nivea Offers",
+    "language": "ar",
+    "integration_id": 736
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 338,
+  "fields": {
+    "name": "أدوات التنظييف",
+    "language": "ar",
+    "integration_id": 103
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 339,
+  "fields": {
+    "name": "عروض الأجهزة الكهربائية",
+    "language": "ar",
+    "integration_id": 749
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 340,
+  "fields": {
+    "name": "Flavored Yogurt",
+    "language": "en",
+    "integration_id": 51
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 341,
+  "fields": {
+    "name": "المبيضات و المطهرات",
+    "language": "ar",
+    "integration_id": 105
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 342,
+  "fields": {
+    "name": "Top Selling Products",
+    "language": "en",
+    "integration_id": 429
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 343,
+  "fields": {
+    "name": "GSA Offers",
+    "language": "en",
+    "integration_id": 670
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 344,
+  "fields": {
+    "name": "خضراوات معلبة",
+    "language": "ar",
+    "integration_id": 17
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 345,
+  "fields": {
+    "name": "Yogurt",
+    "language": "en",
+    "integration_id": 562
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 346,
+  "fields": {
+    "name": "DownTown Special Offers ",
+    "language": "en",
+    "integration_id": 592
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 347,
+  "fields": {
+    "name": "Grocery",
+    "language": "en",
+    "integration_id": 702
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 348,
+  "fields": {
+    "name": "Nestlé Waters",
+    "language": "en",
+    "integration_id": 763
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 349,
+  "fields": {
+    "name": "Fashion & Textiles",
+    "language": "en",
+    "integration_id": 177
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 350,
+  "fields": {
+    "name": "Coca Cola Drinks",
+    "language": "en",
+    "integration_id": 589
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 351,
+  "fields": {
+    "name": "Grocery",
+    "language": "en",
+    "integration_id": 9
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 352,
+  "fields": {
+    "name": "Marina Offers ",
+    "language": "en",
+    "integration_id": 649
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 353,
+  "fields": {
+    "name": "Oil",
+    "language": "en",
+    "integration_id": 217
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 354,
+  "fields": {
+    "name": "Deli",
+    "language": "en",
+    "integration_id": 664
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 355,
+  "fields": {
+    "name": "الطعام المعلب",
+    "language": "ar",
+    "integration_id": 15
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 356,
+  "fields": {
+    "name": "Butter , Oil & Ghee",
+    "language": "en",
+    "integration_id": 8
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 357,
+  "fields": {
+    "name": "Deli",
+    "language": "en",
+    "integration_id": 676
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 358,
+  "fields": {
+    "name": "فول ",
+    "language": "ar",
+    "integration_id": 565
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 359,
+  "fields": {
+    "name": "Rice",
+    "language": "en",
+    "integration_id": 11
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 360,
+  "fields": {
+    "name": "Deli",
+    "language": "en",
+    "integration_id": 655
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 361,
+  "fields": {
+    "name": "Rice , Pasta & Noodles",
+    "language": "en",
+    "integration_id": 10
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 362,
+  "fields": {
+    "name": "Seafood",
+    "language": "en",
+    "integration_id": 667
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 363,
+  "fields": {
+    "name": "Rice",
+    "language": "en",
+    "integration_id": 640
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 364,
+  "fields": {
+    "name": "Meat",
+    "language": "en",
+    "integration_id": 673
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 365,
+  "fields": {
+    "name": "Canned Food",
+    "language": "en",
+    "integration_id": 15
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 366,
+  "fields": {
+    "name": "Meat",
+    "language": "en",
+    "integration_id": 652
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 367,
+  "fields": {
+    "name": "Tuna & Canned Seafood",
+    "language": "en",
+    "integration_id": 18
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 368,
+  "fields": {
+    "name": "Weekend Offers",
+    "language": "en",
+    "integration_id": 749
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 369,
+  "fields": {
+    "name": "Nivea Offers",
+    "language": "en",
+    "integration_id": 736
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 370,
+  "fields": {
+    "name": "Herbs , Spices & Breadcrumbs",
+    "language": "en",
+    "integration_id": 28
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 371,
+  "fields": {
+    "name": "Deli Offers ",
+    "language": "en",
+    "integration_id": 595
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 372,
+  "fields": {
+    "name": "Spreads",
+    "language": "en",
+    "integration_id": 23
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 373,
+  "fields": {
+    "name": "Jams , Honey & Spreads",
+    "language": "en",
+    "integration_id": 20
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 374,
+  "fields": {
+    "name": "أكياس القمامة",
+    "language": "ar",
+    "integration_id": 110
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 375,
+  "fields": {
+    "name": "Sauces & Pastes",
+    "language": "en",
+    "integration_id": 34
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 376,
+  "fields": {
+    "name": "منتجات العناية للنساء",
+    "language": "ar",
+    "integration_id": 97
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 377,
+  "fields": {
+    "name": "Sauces, Dressings & Side Tables",
+    "language": "en",
+    "integration_id": 33
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 378,
+  "fields": {
+    "name": "معطر الجو",
+    "language": "ar",
+    "integration_id": 104
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 379,
+  "fields": {
+    "name": "Sauces",
+    "language": "en",
+    "integration_id": 646
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 380,
+  "fields": {
+    "name": "دجاج مجمد",
+    "language": "ar",
+    "integration_id": 68
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 381,
+  "fields": {
+    "name": "Dates",
+    "language": "en",
+    "integration_id": 292
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 382,
+  "fields": {
+    "name": "الألبان",
+    "language": "ar",
+    "integration_id": 44
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 383,
+  "fields": {
+    "name": "لبن كامل الدسم",
+    "language": "ar",
+    "integration_id": 262
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 384,
+  "fields": {
+    "name": "Iftar Ramadan",
+    "language": "en",
+    "integration_id": 333
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 385,
+  "fields": {
+    "name": "Fresh Offers",
+    "language": "en",
+    "integration_id": 598
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 386,
+  "fields": {
+    "name": "Dates",
+    "language": "en",
+    "integration_id": 574
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 387,
+  "fields": {
+    "name": "Olives & Pickles",
+    "language": "en",
+    "integration_id": 37
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 388,
+  "fields": {
+    "name": "Meat",
+    "language": "en",
+    "integration_id": 661
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 389,
+  "fields": {
+    "name": "Canned Vegetables & Fruits ",
+    "language": "en",
+    "integration_id": 17
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 390,
+  "fields": {
+    "name": "EnaWalks",
+    "language": "ar",
+    "integration_id": 658
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 391,
+  "fields": {
+    "name": "Honey",
+    "language": "en",
+    "integration_id": 22
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 392,
+  "fields": {
+    "name": "Test1 ",
+    "language": "en",
+    "integration_id": 739
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 393,
+  "fields": {
+    "name": "Pasta",
+    "language": "en",
+    "integration_id": 12
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 394,
+  "fields": {
+    "name": "Cereals",
+    "language": "en",
+    "integration_id": 30
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 395,
+  "fields": {
+    "name": "Electronics",
+    "language": "ar",
+    "integration_id": 679
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 396,
+  "fields": {
+    "name": "Breakfast , Nuts & Seeds",
+    "language": "en",
+    "integration_id": 29
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 397,
+  "fields": {
+    "name": "test2",
+    "language": "ar",
+    "integration_id": 745
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 398,
+  "fields": {
+    "name": "Jams",
+    "language": "en",
+    "integration_id": 21
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 399,
+  "fields": {
+    "name": "test",
+    "language": "ar",
+    "integration_id": 590
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 400,
+  "fields": {
+    "name": "Beverages",
+    "language": "en",
+    "integration_id": 72
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 401,
+  "fields": {
+    "name": "Nouri Offers",
+    "language": "ar",
+    "integration_id": 754
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 402,
+  "fields": {
+    "name": "Tea",
+    "language": "en",
+    "integration_id": 74
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 403,
+  "fields": {
+    "name": "منظفات التواليت",
+    "language": "ar",
+    "integration_id": 108
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 404,
+  "fields": {
+    "name": "تبرعات",
+    "language": "ar",
+    "integration_id": 622
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 405,
+  "fields": {
+    "name": "Baking Supplies",
+    "language": "en",
+    "integration_id": 27
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 406,
+  "fields": {
+    "name": "Hero",
+    "language": "ar",
+    "integration_id": 602
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 407,
+  "fields": {
+    "name": "Sugar & Baking Essentials",
+    "language": "en",
+    "integration_id": 24
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 408,
+  "fields": {
+    "name": "TEST",
+    "language": "ar",
+    "integration_id": 607
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 409,
+  "fields": {
+    "name": "Coffee",
+    "language": "en",
+    "integration_id": 75
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 410,
+  "fields": {
+    "name": "Care&More Offers",
+    "language": "ar",
+    "integration_id": 742
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 411,
+  "fields": {
+    "name": "Vinegar",
+    "language": "en",
+    "integration_id": 35
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 412,
+  "fields": {
+    "name": "Bobana Offers",
+    "language": "ar",
+    "integration_id": 747
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 413,
+  "fields": {
+    "name": "Healthy & Specialty",
+    "language": "en",
+    "integration_id": 88
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 414,
+  "fields": {
+    "name": "Signal Offers",
+    "language": "ar",
+    "integration_id": 757
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 415,
+  "fields": {
+    "name": " Sugar Free",
+    "language": "en",
+    "integration_id": 92
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 416,
+  "fields": {
+    "name": "EnaWalks",
+    "language": "en",
+    "integration_id": 658
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 417,
+  "fields": {
+    "name": "Desserts  ",
+    "language": "en",
+    "integration_id": 274
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 418,
+  "fields": {
+    "name": "Electronics",
+    "language": "en",
+    "integration_id": 679
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 419,
+  "fields": {
+    "name": "Milk",
+    "language": "en",
+    "integration_id": 44
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 420,
+  "fields": {
+    "name": "Powder Milk",
+    "language": "en",
+    "integration_id": 319
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 421,
+  "fields": {
+    "name": "Grocery",
+    "language": "en",
+    "integration_id": 7
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 422,
+  "fields": {
+    "name": "Spinneys Products",
+    "language": "en",
+    "integration_id": 3
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 423,
+  "fields": {
+    "name": "test2",
+    "language": "en",
+    "integration_id": 745
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 424,
+  "fields": {
+    "name": "Herbal & Hot Drinks",
+    "language": "en",
+    "integration_id": 79
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 425,
+  "fields": {
+    "name": "test",
+    "language": "en",
+    "integration_id": 590
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 426,
+  "fields": {
+    "name": "Soups",
+    "language": "en",
+    "integration_id": 289
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 427,
+  "fields": {
+    "name": "Nouri Offers",
+    "language": "en",
+    "integration_id": 754
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 428,
+  "fields": {
+    "name": "Sugar",
+    "language": "en",
+    "integration_id": 25
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 429,
+  "fields": {
+    "name": "fresh pickles",
+    "language": "en",
+    "integration_id": 492
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 430,
+  "fields": {
+    "name": "Online Deals",
+    "language": "en",
+    "integration_id": 360
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 431,
+  "fields": {
+    "name": "Ghee",
+    "language": "en",
+    "integration_id": 214
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 432,
+  "fields": {
+    "name": "Cleaning",
+    "language": "en",
+    "integration_id": 6
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 433,
+  "fields": {
+    "name": "Full Cream Milk",
+    "language": "en",
+    "integration_id": 262
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 434,
+  "fields": {
+    "name": "Beans ",
+    "language": "en",
+    "integration_id": 565
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 435,
+  "fields": {
+    "name": "Beauty & Personal Care",
+    "language": "en",
+    "integration_id": 95
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 436,
+  "fields": {
+    "name": "Pulse & Grains",
+    "language": "en",
+    "integration_id": 14
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 437,
+  "fields": {
+    "name": "Test",
+    "language": "en",
+    "integration_id": 733
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 438,
+  "fields": {
+    "name": "Sokhna offerss",
+    "language": "en",
+    "integration_id": 798
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 439,
+  "fields": {
+    "name": "Noodles",
+    "language": "en",
+    "integration_id": 13
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 440,
+  "fields": {
+    "name": "البيض",
+    "language": "ar",
+    "integration_id": 54
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 441,
+  "fields": {
+    "name": "Fresh Cheese",
+    "language": "en",
+    "integration_id": 40
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 442,
+  "fields": {
+    "name": "لحوم مجمدة",
+    "language": "ar",
+    "integration_id": 69
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 443,
+  "fields": {
+    "name": "cheese - fresh",
+    "language": "en",
+    "integration_id": 486
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 444,
+  "fields": {
+    "name": "الزيت",
+    "language": "ar",
+    "integration_id": 217
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 445,
+  "fields": {
+    "name": "Processed Cheese",
+    "language": "en",
+    "integration_id": 538
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 446,
+  "fields": {
+    "name": "مكافحة الحشرات",
+    "language": "ar",
+    "integration_id": 121
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 447,
+  "fields": {
+    "name": "Fresh Cheese ",
+    "language": "en",
+    "integration_id": 580
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 448,
+  "fields": {
+    "name": "Men's Shaving",
+    "language": "ar",
+    "integration_id": 441
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 449,
+  "fields": {
+    "name": "White Cheese",
+    "language": "en",
+    "integration_id": 535
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 450,
+  "fields": {
+    "name": "Hero",
+    "language": "en",
+    "integration_id": 602
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 451,
+  "fields": {
+    "name": "منتجات العناية للرجال",
+    "language": "ar",
+    "integration_id": 98
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 452,
+  "fields": {
+    "name": "Cold Cuts & Deli",
+    "language": "en",
+    "integration_id": 55
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 453,
+  "fields": {
+    "name": "TEST",
+    "language": "en",
+    "integration_id": 607
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 454,
+  "fields": {
+    "name": "Deli & Cheese Deals",
+    "language": "en",
+    "integration_id": 699
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 455,
+  "fields": {
+    "name": "الجبن الطازج",
+    "language": "ar",
+    "integration_id": 40
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 456,
+  "fields": {
+    "name": "Donation",
+    "language": "en",
+    "integration_id": 622
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 457,
+  "fields": {
+    "name": "Deli Deals",
+    "language": "en",
+    "integration_id": 383
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 458,
+  "fields": {
+    "name": "Care&More Offers",
+    "language": "en",
+    "integration_id": 742
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 459,
+  "fields": {
+    "name": "disabled",
+    "language": "en",
+    "integration_id": 462
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 460,
+  "fields": {
+    "name": "Bobana Offers",
+    "language": "en",
+    "integration_id": 747
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 461,
+  "fields": {
+    "name": "Poultry & Chicken ",
+    "language": "en",
+    "integration_id": 65
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 462,
+  "fields": {
+    "name": "الجبن الطازج",
+    "language": "ar",
+    "integration_id": 486
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 463,
+  "fields": {
+    "name": "Signal Offers",
+    "language": "en",
+    "integration_id": 757
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 464,
+  "fields": {
+    "name": "needs categories",
+    "language": "en",
+    "integration_id": 459
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 465,
+  "fields": {
+    "name": "Fresh Cheese ",
+    "language": "ar",
+    "integration_id": 580
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 466,
+  "fields": {
+    "name": "Juices",
+    "language": "en",
+    "integration_id": 77
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 467,
+  "fields": {
+    "name": "منتجات ورقية وبلاستيكية",
+    "language": "ar",
+    "integration_id": 117
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 468,
+  "fields": {
+    "name": "Ramdan Juices ",
+    "language": "en",
+    "integration_id": 559
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 469,
+  "fields": {
+    "name": "مناديل الوجه",
+    "language": "ar",
+    "integration_id": 118
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 470,
+  "fields": {
+    "name": "Soft Drinks",
+    "language": "en",
+    "integration_id": 76
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 471,
+  "fields": {
+    "name": "تخزيين الطعام",
+    "language": "ar",
+    "integration_id": 131
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 472,
+  "fields": {
+    "name": "Water",
+    "language": "en",
+    "integration_id": 73
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 473,
+  "fields": {
+    "name": "رول تواليت",
+    "language": "ar",
+    "integration_id": 120
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 474,
+  "fields": {
+    "name": "Biscuits",
+    "language": "en",
+    "integration_id": 83
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 475,
+  "fields": {
+    "name": "جبنة بيضاء",
+    "language": "ar",
+    "integration_id": 535
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 476,
+  "fields": {
+    "name": "Chocolate",
+    "language": "en",
+    "integration_id": 81
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 477,
+  "fields": {
+    "name": "اللحوم الباردة",
+    "language": "ar",
+    "integration_id": 55
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 478,
+  "fields": {
+    "name": "جبن ولحوم باردة",
+    "language": "ar",
+    "integration_id": 699
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 479,
+  "fields": {
+    "name": "Corona",
+    "language": "en",
+    "integration_id": 426
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 480,
+  "fields": {
+    "name": "الزيتون و المخللات",
+    "language": "ar",
+    "integration_id": 37
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 481,
+  "fields": {
+    "name": "Candy , Gum",
+    "language": "en",
+    "integration_id": 82
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 482,
+  "fields": {
+    "name": "مخللات",
+    "language": "ar",
+    "integration_id": 492
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 483,
+  "fields": {
+    "name": "one day offers",
+    "language": "en",
+    "integration_id": 453
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 484,
+  "fields": {
+    "name": "Cleaning Products ",
+    "language": "en",
+    "integration_id": 102
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 485,
+  "fields": {
+    "name": "Dishwashing",
+    "language": "en",
+    "integration_id": 116
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 486,
+  "fields": {
+    "name": "Kitchen Roll",
+    "language": "en",
+    "integration_id": 119
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 487,
+  "fields": {
+    "name": "Tissues, Wipes & Rolls",
+    "language": "en",
+    "integration_id": 117
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 488,
+  "fields": {
+    "name": "Tissues & Wipes ",
+    "language": "en",
+    "integration_id": 118
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 489,
+  "fields": {
+    "name": "Bleach & Disinfectant",
+    "language": "en",
+    "integration_id": 105
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 490,
+  "fields": {
+    "name": "Cleaning Supplies",
+    "language": "en",
+    "integration_id": 103
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 491,
+  "fields": {
+    "name": "Households",
+    "language": "en",
+    "integration_id": 129
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 492,
+  "fields": {
+    "name": "Food Storage",
+    "language": "en",
+    "integration_id": 131
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 493,
+  "fields": {
+    "name": "Insect & Pest Control",
+    "language": "en",
+    "integration_id": 121
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 494,
+  "fields": {
+    "name": "Laundry",
+    "language": "en",
+    "integration_id": 112
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 495,
+  "fields": {
+    "name": "Detergents",
+    "language": "en",
+    "integration_id": 113
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 496,
+  "fields": {
+    "name": "Kitchenware",
+    "language": "en",
+    "integration_id": 135
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 497,
+  "fields": {
+    "name": "Toilet Rolls",
+    "language": "en",
+    "integration_id": 120
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 498,
+  "fields": {
+    "name": "Garbage Bags",
+    "language": "en",
+    "integration_id": 110
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 499,
+  "fields": {
+    "name": "Men's Shaving",
+    "language": "en",
+    "integration_id": 441
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 500,
+  "fields": {
+    "name": "Men`s Care",
+    "language": "en",
+    "integration_id": 98
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 501,
+  "fields": {
+    "name": "Hair Care",
+    "language": "en",
+    "integration_id": 100
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 502,
+  "fields": {
+    "name": "Deodorants",
+    "language": "en",
+    "integration_id": 283
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 503,
+  "fields": {
+    "name": "Shower , Bath & Soap",
+    "language": "en",
+    "integration_id": 101
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 504,
+  "fields": {
+    "name": "Imported cheese",
+    "language": "en",
+    "integration_id": 547
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 505,
+  "fields": {
+    "name": "Fresh Halawa",
+    "language": "en",
+    "integration_id": 351
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 506,
+  "fields": {
+    "name": "Top sales Deli",
+    "language": "en",
+    "integration_id": 510
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 507,
+  "fields": {
+    "name": "Test",
+    "language": "ar",
+    "integration_id": 733
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 508,
+  "fields": {
+    "name": "Romy cheese",
+    "language": "en",
+    "integration_id": 532
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 509,
+  "fields": {
+    "name": "Sokhna offerss",
+    "language": "ar",
+    "integration_id": 798
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 510,
+  "fields": {
+    "name": "Mozzarella ",
+    "language": "en",
+    "integration_id": 550
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 511,
+  "fields": {
+    "name": "جبن مستوردة",
+    "language": "ar",
+    "integration_id": 547
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 512,
+  "fields": {
+    "name": "Seafood & Fish",
+    "language": "en",
+    "integration_id": 66
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 513,
+  "fields": {
+    "name": "حلاوة فريش",
+    "language": "ar",
+    "integration_id": 351
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 514,
+  "fields": {
+    "name": "Seafood",
+    "language": "en",
+    "integration_id": 708
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 515,
+  "fields": {
+    "name": "Meat",
+    "language": "en",
+    "integration_id": 64
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 516,
+  "fields": {
+    "name": "Meat & Poultry",
+    "language": "en",
+    "integration_id": 298
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 517,
+  "fields": {
+    "name": "Meats & Poultrys",
+    "language": "en",
+    "integration_id": 477
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 518,
+  "fields": {
+    "name": "Meats",
+    "language": "en",
+    "integration_id": 480
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 519,
+  "fields": {
+    "name": "Top sales fresh food",
+    "language": "en",
+    "integration_id": 507
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 520,
+  "fields": {
+    "name": "Meat",
+    "language": "en",
+    "integration_id": 631
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 521,
+  "fields": {
+    "name": "Top sales Deli",
+    "language": "ar",
+    "integration_id": 510
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 522,
+  "fields": {
+    "name": "Eid al Adha",
+    "language": "en",
+    "integration_id": 628
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 523,
+  "fields": {
+    "name": "جبنة رومي",
+    "language": "ar",
+    "integration_id": 532
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 524,
+  "fields": {
+    "name": "Fresh Food Deals",
+    "language": "en",
+    "integration_id": 366
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 525,
+  "fields": {
+    "name": "جبن مطبوخ",
+    "language": "ar",
+    "integration_id": 538
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 526,
+  "fields": {
+    "name": "Frozen Food",
+    "language": "en",
+    "integration_id": 67
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 527,
+  "fields": {
+    "name": "Meat & Poultry ",
+    "language": "en",
+    "integration_id": 714
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 528,
+  "fields": {
+    "name": "عروض الجبن والمقطعات",
+    "language": "ar",
+    "integration_id": 383
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 529,
+  "fields": {
+    "name": "Frozen Chicken",
+    "language": "en",
+    "integration_id": 68
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 530,
+  "fields": {
+    "name": "chilled",
+    "language": "en",
+    "integration_id": 415
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 531,
+  "fields": {
+    "name": "Ready Fresh Meals",
+    "language": "en",
+    "integration_id": 529
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 532,
+  "fields": {
+    "name": "Frozen Vegetables",
+    "language": "en",
+    "integration_id": 70
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 533,
+  "fields": {
+    "name": "Fruits",
+    "language": "en",
+    "integration_id": 63
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 534,
+  "fields": {
+    "name": "Fruits & Vegetables",
+    "language": "en",
+    "integration_id": 295
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 535,
+  "fields": {
+    "name": "Vegetables",
+    "language": "en",
+    "integration_id": 62
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 536,
+  "fields": {
+    "name": "Mango Festival",
+    "language": "en",
+    "integration_id": 722
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 537,
+  "fields": {
+    "name": "Frozen Beef",
+    "language": "en",
+    "integration_id": 69
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 538,
+  "fields": {
+    "name": "Ready Made Food",
+    "language": "en",
+    "integration_id": 71
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 539,
+  "fields": {
+    "name": "جبن المبشور والموزاريلا",
+    "language": "ar",
+    "integration_id": 550
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 540,
+  "fields": {
+    "name": "Ice Cream",
+    "language": "en",
+    "integration_id": 84
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 541,
+  "fields": {
+    "name": "أسماك",
+    "language": "ar",
+    "integration_id": 708
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 542,
+  "fields": {
+    "name": "Face & Body Skincare",
+    "language": "en",
+    "integration_id": 96
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 543,
+  "fields": {
+    "name": "اللحوم",
+    "language": "ar",
+    "integration_id": 64
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 544,
+  "fields": {
+    "name": "Ladies' Care",
+    "language": "en",
+    "integration_id": 97
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 545,
+  "fields": {
+    "name": "لحوم ودواجن",
+    "language": "ar",
+    "integration_id": 298
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 546,
+  "fields": {
+    "name": "Cleaning Tools",
+    "language": "en",
+    "integration_id": 122
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 547,
+  "fields": {
+    "name": "اللحوم والدواجن",
+    "language": "ar",
+    "integration_id": 477
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 548,
+  "fields": {
+    "name": "اللحوم",
+    "language": "ar",
+    "integration_id": 480
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 549,
+  "fields": {
+    "name": "Brushes , Mops & Buckets",
+    "language": "en",
+    "integration_id": 107
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 550,
+  "fields": {
+    "name": "Top sales fresh food",
+    "language": "ar",
+    "integration_id": 507
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 551,
+  "fields": {
+    "name": "Home Accessories",
+    "language": "en",
+    "integration_id": 130
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 552,
+  "fields": {
+    "name": "لحوم",
+    "language": "ar",
+    "integration_id": 631
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 553,
+  "fields": {
+    "name": "Fabric Softener",
+    "language": "en",
+    "integration_id": 114
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 554,
+  "fields": {
+    "name": "مستلزمات عيد الأضحى",
+    "language": "ar",
+    "integration_id": 628
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 555,
+  "fields": {
+    "name": "Fabric Care",
+    "language": "en",
+    "integration_id": 115
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 556,
+  "fields": {
+    "name": "Air Freshner",
+    "language": "en",
+    "integration_id": 104
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 557,
+  "fields": {
+    "name": "Multi-Purpose Cleaning",
+    "language": "en",
+    "integration_id": 109
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 558,
+  "fields": {
+    "name": "Toilet Cleaning",
+    "language": "en",
+    "integration_id": 108
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 559,
+  "fields": {
+    "name": "Skimmed Milk",
+    "language": "en",
+    "integration_id": 46
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 560,
+  "fields": {
+    "name": "Rayeb",
+    "language": "en",
+    "integration_id": 268
+  }
+}
+]

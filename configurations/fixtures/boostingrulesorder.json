@@ -1,0 +1,29 @@
+[
+{
+  "model": "configurations.boostingrulesorder",
+  "pk": 1,
+  "fields": {
+    "config": 1,
+    "entity_type": "product",
+    "order": 1
+  }
+},
+{
+  "model": "configurations.boostingrulesorder",
+  "pk": 2,
+  "fields": {
+    "config": 1,
+    "entity_type": "brand",
+    "order": 2
+  }
+},
+{
+  "model": "configurations.boostingrulesorder",
+  "pk": 3,
+  "fields": {
+    "config": 1,
+    "entity_type": "category",
+    "order": 3
+  }
+}
+]

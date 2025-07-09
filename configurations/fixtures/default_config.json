@@ -1,0 +1,12 @@
+[
+{
+  "model": "configurations.config",
+  "pk": 1,
+  "fields": {
+    "semantic_keyword_weight": 0.2,
+    "product_recommendations_count": 5,
+    "is_enabled_autocomplete": true,
+    "is_default": true
+  }
+}
+]
